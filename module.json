@@ -19,7 +19,7 @@
   "version": "2.1.0",
   "compatibility": {
     "minimum": "14",
-    "verified": "14.369"
+    "verified": "14.371"
   },
   "relationships": {
     "systems": [
@@ -27,7 +27,7 @@
         "id": "torgeternity",
         "type": "system",
         "compatibility": {
-          "minimum": "14.7.8"
+          "minimum": "14.8.0"
         }
       }
     ]
