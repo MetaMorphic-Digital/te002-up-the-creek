@@ -3172,7 +3172,28 @@ journal:
             euch mit Ärger rechnen. Die Situation ist ziemlich schwierig. Es
             befinden sich Hunderte Edeinos in der Gegend. Ihr müsst den Spuren
             folgen und die Stele finden, bevor der Großteil der hier anwesenden
-            Kreaturen auf euch aufmerksam wird!</p>
+            Kreaturen auf euch aufmerksam wird!</p><h3>Dilemmas</h3><p>Wenn ein
+            Dilemma auf der Karte auftaucht, wird die Karte immer so behandelt,
+            als ob der aktuelle Schritt verfügbar wäre (also beispielsweise A,
+            wenn die Gruppe gerade mit der DPA begonnen hat, B, wenn sie gerade
+            Schritt A beendet hat usw.) Doch diesmal gibt es schwerwiegende
+            Konsequenzen für einen Fehlschlag. Versucht man die Runde zu
+            überspringen und gar nicht erst zu würfeln, so hat dies die gleichen
+            Konsequenzen wie ein Fehlschlag!</p><p><strong>Komplikation:
+            </strong>Ein seltsamer Nebel kriecht durch das Tal mit der Stele,
+            wodurch es wesentlich schwieriger ist, sich zu orientieren. Wenn die
+            Gruppe scheitert, werden alle weiteren Proben während der
+            Dramatischen Probenabwicklung mit einem Malus von –1
+            ausgeführt.</p><p><strong>Potenzieller Rückschlag: </strong>Ein
+            größerer Kriegstrupp trifft in der Gegend ein, und die Helden müssen
+            fliehen und es auf einer neuen Route noch einmal versuchen. Der
+            letzte vollendete Schritt ist verloren. Wenn die Gruppe
+            beispielsweise eine Probe für Schritt B abgelegt hat, muss sie jetzt
+            erneut Schritt B vollenden.</p><p><strong>Kritisches Problem:
+            </strong>Die Edeinos werden durch Lärm und Aktivität angelockt und
+            beginnen in großer Zahl einzutreffen. Die Storm Knights müssen es
+            aus einer völlig anderen Richtung erneut versuchen. Alle bisher
+            erzielten Schritte sind verloren.</p>
           numberRounds: 5
           stepA:
             description: >-
@@ -3186,6 +3207,7 @@ journal:
             test1dn: 10
             test2dn: null
             test1skill: tracking
+            test2skill: ''
           stepB:
             description: >-
               <p> Dabei handelt es sich um eine Anspruchsvolle (MW 12)
@@ -3194,9 +3216,10 @@ journal:
               immer gilt: Nicht alle Spieler machen diese Probe, sondern nur
               einer.</p>
             title: Am Hauptlager der Edeinos vorbeischleichen.
-            test1dn: 10
+            test1dn: 12
             test2dn: null
-            test1skill: find
+            test1skill: stealth
+            test2skill: ''
           stepC:
             description: >-
               <p>Dabei handelt es sich um eine MW 10 Überlebenskunst-Probe.
@@ -3211,6 +3234,7 @@ journal:
             test1dn: 10
             test2dn: null
             test1skill: survival
+            test2skill: ''
           stepD:
             description: >-
               <p><span style="color:rgb(0, 0, 0);font-family:'Palatino
@@ -3258,6 +3282,7 @@ journal:
             test1dn: 14
             test2dn: null
             test1skill: reality
+            test2skill: ''
           success: >-
             <p>Als ihr in die Nähe des Steinmonolithen kommt, könnt ihr eine
             dumpfe pulsierende Energie darin spüren, die sich ähnlich anfühlt,
@@ -9100,7 +9125,7 @@ _stats:
   systemId: torgeternity
   systemVersion: 14.7.4
   createdTime: 1793284514709
-  modifiedTime: 1797161438724
+  modifiedTime: 1797163496126
   lastModifiedBy: VLUYtUykEuky2tVx
   compendiumSource: null
   duplicateSource: null
