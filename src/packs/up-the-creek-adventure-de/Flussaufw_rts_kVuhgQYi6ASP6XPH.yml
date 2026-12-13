@@ -59,9 +59,9 @@ actors:
             flags: {}
             _stats:
               compendiumSource: null
-              coreVersion: '14.370'
+              coreVersion: '14.371'
               systemId: torgeternity
-              systemVersion: 14.7.8
+              systemVersion: 14.8.0
               createdTime: null
               modifiedTime: null
               lastModifiedBy: null
@@ -108,9 +108,9 @@ actors:
           default: 0
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -166,9 +166,9 @@ actors:
         flags: {}
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -224,9 +224,9 @@ actors:
           default: 0
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -272,9 +272,9 @@ actors:
           default: 0
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -326,9 +326,9 @@ actors:
         flags: {}
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -787,9 +787,9 @@ actors:
     _stats:
       compendiumSource: >-
         Compendium.te002-up-the-creek.flussaufwaerts-actors-de.Actor.79QlSpFHAUG1waUy
-      coreVersion: '14.370'
+      coreVersion: '14.371'
       systemId: torgeternity
-      systemVersion: 14.7.8
+      systemVersion: 14.8.0
       createdTime: null
       modifiedTime: null
       lastModifiedBy: null
@@ -836,9 +836,9 @@ actors:
           default: 0
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -875,9 +875,9 @@ actors:
           default: 0
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -918,9 +918,9 @@ actors:
           default: 0
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -955,9 +955,9 @@ actors:
           default: 0
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -1003,9 +1003,9 @@ actors:
           default: 0
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -1459,9 +1459,9 @@ actors:
     _stats:
       compendiumSource: >-
         Compendium.te002-up-the-creek.flussaufwaerts-actors-de.Actor.7wnGsivXeS6pNRkk
-      coreVersion: '14.370'
+      coreVersion: '14.371'
       systemId: torgeternity
-      systemVersion: 14.7.8
+      systemVersion: 14.8.0
       createdTime: null
       modifiedTime: null
       lastModifiedBy: null
@@ -1504,9 +1504,9 @@ actors:
           default: 0
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -1533,9 +1533,9 @@ actors:
             statuses: []
             _stats:
               compendiumSource: null
-              coreVersion: '14.370'
+              coreVersion: '14.371'
               systemId: torgeternity
-              systemVersion: 14.7.8
+              systemVersion: 14.8.0
               lastModifiedBy: null
               createdTime: null
               modifiedTime: null
@@ -1591,9 +1591,9 @@ actors:
           default: 0
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -1621,9 +1621,9 @@ actors:
             statuses: []
             _stats:
               compendiumSource: null
-              coreVersion: '14.370'
+              coreVersion: '14.371'
               systemId: torgeternity
-              systemVersion: 14.7.8
+              systemVersion: 14.8.0
               lastModifiedBy: null
               createdTime: null
               modifiedTime: null
@@ -1716,9 +1716,9 @@ actors:
             flags: {}
             _stats:
               compendiumSource: null
-              coreVersion: '14.370'
+              coreVersion: '14.371'
               systemId: torgeternity
-              systemVersion: 14.7.8
+              systemVersion: 14.8.0
               lastModifiedBy: null
               createdTime: null
               modifiedTime: null
@@ -1764,9 +1764,9 @@ actors:
         folder: null
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -1805,9 +1805,9 @@ actors:
           default: 0
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -1852,9 +1852,9 @@ actors:
           default: 0
         _stats:
           compendiumSource: null
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           lastModifiedBy: null
           createdTime: null
           modifiedTime: null
@@ -2306,9 +2306,9 @@ actors:
     _stats:
       compendiumSource: >-
         Compendium.te002-up-the-creek.flussaufwaerts-actors-de.Actor.CtZupV8NO2NL5aMf
-      coreVersion: '14.370'
+      coreVersion: '14.371'
       systemId: torgeternity
-      systemVersion: 14.7.8
+      systemVersion: 14.8.0
       createdTime: null
       modifiedTime: null
       lastModifiedBy: null
@@ -2342,8 +2342,8 @@ journal:
         flags: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -2419,8 +2419,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -2484,8 +2484,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -2517,8 +2517,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -2550,8 +2550,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -2588,15 +2588,17 @@ journal:
             Probenabwicklung</h2><p>Bei Torg Eternity kann man eine derartige
             vielschichtige Situation mittels einer sogenannten
             @UUID[Compendium.torgeternity.system-de-basisregeln.JournalEntry.ePJekdztsz1JPoT9.JournalEntryPage.v46rtTLn1xMuJBSz#dramatische-probenabwicklung]{Dramatische
-            Probenabwicklung} (DPA) abhandeln. Das Team hat dabei fünf Runden
-            (aufgedeckte Dramakarten) Zeit, um seinen Auftrag erfolgreich
-            abzuschließen, die normalerweise vier Schritte umfasst. In unserem
-            Fall bekommen es die Helden nach Ablauf der fünf Runden mit so
-            vielen heranstürmendenden Edeinos zu tun, dass sie sich geschlagen
-            zum Boot zurückziehen müssen. Wenn das Team allerdings die vier
-            Schritte in fünf Runden oder weniger abschließt, kann es die Stele
-            auskundschaften und rechtzeitig zum Boot zurückkehren, bevor große
-            Kriegstrupps eintreffen.</p><p>Die Schritte sind in unserem Fall wie
+            Probenabwicklung} (DPA)
+            abhandeln.</p><p>@UUID[JournalEntry.oiKbe1xBgkBuOXaa.JournalEntryPage.bkI06GglDflxHs5C]{Land
+            in Sicht!}</p><p>Das Team hat dabei fünf Runden (aufgedeckte
+            Dramakarten) Zeit, um seinen Auftrag erfolgreich abzuschließen, die
+            normalerweise vier Schritte umfasst. In unserem Fall bekommen es die
+            Helden nach Ablauf der fünf Runden mit so vielen heranstürmendenden
+            Edeinos zu tun, dass sie sich geschlagen zum Boot zurückziehen
+            müssen. Wenn das Team allerdings die vier Schritte in fünf Runden
+            oder weniger abschließt, kann es die Stele auskundschaften und
+            rechtzeitig zum Boot zurückkehren, bevor große Kriegstrupps
+            eintreffen.</p><p>Die Schritte sind in unserem Fall wie
             folgt:</p><p><strong>Schritt A:</strong> Den Spuren in die richtige
             Gegend folgen. Dies ist eine <em>Spurenlesen</em>-Probe (MW 10). Die
             meisten Helden haben dies nicht, allerdings können sie die Probe
@@ -2767,8 +2769,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -2847,8 +2849,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -2860,8 +2862,8 @@ journal:
     flags: {}
     _stats:
       systemId: torgeternity
-      systemVersion: 14.7.8
-      coreVersion: '14.370'
+      systemVersion: 14.8.0
+      coreVersion: '14.371'
       createdTime: null
       modifiedTime: null
       lastModifiedBy: null
@@ -2899,8 +2901,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -2930,8 +2932,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -2962,8 +2964,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -2996,8 +2998,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -3028,8 +3030,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -3061,8 +3063,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -3092,8 +3094,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -3125,8 +3127,8 @@ journal:
           core: {}
         _stats:
           systemId: torgeternity
-          systemVersion: 14.7.8
-          coreVersion: '14.370'
+          systemVersion: 14.8.0
+          coreVersion: '14.371'
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -3139,8 +3141,8 @@ journal:
       core: {}
     _stats:
       systemId: torgeternity
-      systemVersion: 14.7.8
-      coreVersion: '14.370'
+      systemVersion: 14.8.0
+      coreVersion: '14.371'
       createdTime: null
       modifiedTime: null
       lastModifiedBy: null
@@ -3154,6 +3156,190 @@ journal:
     categories: []
     _id: wiHr42IuqULFFjgY
     sort: 100000
+  - folder: fefRaTs9P2CL9BmZ
+    name: Dramatische Probenabwicklung
+    _id: oiKbe1xBgkBuOXaa
+    pages:
+      - sort: 100000
+        name: Land in Sicht!
+        type: dsr
+        _id: bkI06GglDflxHs5C
+        system:
+          description: >-
+            <p>Keine Feinde warten an der Küste auf euch, aber die zahlreichen
+            Spuren der Edeinos mit ihren drei Zehen und das Brüllen eines
+            gigantischen Dinosauriers, das die Bäume erzittern lässt, lassen
+            euch mit Ärger rechnen. Die Situation ist ziemlich schwierig. Es
+            befinden sich Hunderte Edeinos in der Gegend. Ihr müsst den Spuren
+            folgen und die Stele finden, bevor der Großteil der hier anwesenden
+            Kreaturen auf euch aufmerksam wird!</p>
+          numberRounds: 5
+          stepA:
+            description: >-
+              <p> Dies ist eine Spurenlesen-Probe (MW 10). Die meisten Helden
+              haben dies nicht, allerdings können sie die Probe Ungeübt ablegen,
+              indem sie Verstand ohne Fertigkeitsstufen verwenden. Du kannst sie
+              aber auch auf die Fertigkeit klicken lassen. Ist sie nicht zu
+              sehen, wird mit einem Klick auf "Fertigkeiten" auch die
+              ungelernten Fertigkeiten eingeblendet.</p>
+            title: Den Spuren in die richtige Gegend folgen.
+            test1dn: 10
+            test2dn: null
+            test1skill: tracking
+          stepB:
+            description: >-
+              <p> Dabei handelt es sich um eine Anspruchsvolle (MW 12)
+              Heimlichkeits-Probe. Wenn ein Charakter dies nicht hat, kann er
+              stattdessen die Probe Ungeübt auf Geschicklichkeit ablegen. Wie
+              immer gilt: Nicht alle Spieler machen diese Probe, sondern nur
+              einer.</p>
+            title: Am Hauptlager der Edeinos vorbeischleichen.
+            test1dn: 10
+            test2dn: null
+            test1skill: find
+          stepC:
+            description: >-
+              <p>Dabei handelt es sich um eine MW 10 Überlebenskunst-Probe.
+              Überlebenskunst basiert auf Verstand. Der Weltenläufer verfügt
+              über eine Machete, wodurch Überlebenskunst-Proben Begünstigt
+              werden. Bei einer Begünstigten Probe kann man den ersten Wurf
+              wiederholen, wenn einem das Resultat nicht gefällt, muss jedoch
+              das zweite Resultat auch dann akzeptieren, wenn es schlechter ist!
+              In Foundry bedeutet dies, dass einfach nochmal auf die Fertigkeit
+              gewürfelt wird und das erste Ergebnis dabei ignoriert wird.</p>
+            title: Sich durch das dichte Unterholz zur Stele kämpfen.
+            test1dn: 10
+            test2dn: null
+            test1skill: survival
+          stepD:
+            description: >-
+              <p><span style="color:rgb(0, 0, 0);font-family:'Palatino
+              Linotype';font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:justify;text-indent:12px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(255,
+              247, 247,
+              0.25);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline
+              !important;float:none">Dies ist eine </span><span
+              style="box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:rgb(93,
+              20, 43) rgba(0, 0, 0, 0);color:rgb(0, 0,
+              0);font-size:14px;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:justify;text-indent:12px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(255,
+              247, 247,
+              0.25);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;font-family:'Palatino
+              Linotype'">Realitäts</span><span style="color:rgb(0, 0,
+              0);font-family:'Palatino
+              Linotype';font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:justify;text-indent:12px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(255,
+              247, 247,
+              0.25);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline
+              !important;float:none">-Probe (MW 14). Jeder Storm Knight verfügt
+              über </span><span
+              style="box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:rgb(93,
+              20, 43) rgba(0, 0, 0, 0);color:rgb(0, 0,
+              0);font-size:14px;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:justify;text-indent:12px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(255,
+              247, 247,
+              0.25);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;font-family:'Palatino
+              Linotype'">Realität</span><span style="color:rgb(0, 0,
+              0);font-family:'Palatino
+              Linotype';font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:justify;text-indent:12px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(255,
+              247, 247,
+              0.25);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline
+              !important;float:none">, basierend auf </span><span
+              style="box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:rgb(93,
+              20, 43) rgba(0, 0, 0, 0);color:rgb(0, 0,
+              0);font-size:14px;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:justify;text-indent:12px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(255,
+              247, 247,
+              0.25);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;font-family:'Palatino
+              Linotype'">Geist</span><span style="color:rgb(0, 0,
+              0);font-family:'Palatino
+              Linotype';font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:justify;text-indent:12px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(255,
+              247, 247,
+              0.25);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline
+              !important;float:none">.</span></p>
+            title: >-
+              Erspüren, ob die Stele aktiv ist und ob sie über spezielle
+              Verteidigungsmaßnahmen verfügt.
+            test1dn: 14
+            test2dn: null
+            test1skill: reality
+          success: >-
+            <p>Als ihr in die Nähe des Steinmonolithen kommt, könnt ihr eine
+            dumpfe pulsierende Energie darin spüren, die sich ähnlich anfühlt,
+            wie die Energie, die euch durchströmt, wenn ihr das Lebende Land
+            betretet. Ihr greift nach der Energie und könnt Worte und Bilder in
+            eurem Verstand spüren. Reserve. Diese Stelle würde eine neue Grenze
+            für das Lebende Land erzeugen, wenn eine der Hauptstelen entwurzelt
+            werden würde. Sie KÖNNEN also entwurzelt werden. Die Umwandlung zur
+            Realität der Zentralerde ist allerdings ein extrem gewaltsamer
+            Vorgang und löscht die normale Bevölkerung in der Zone aus, die
+            bereits einmal transformiert wurden. Dagegen kann man allerdings
+            vorgehen, indem Storm Knights das Gebiet zuerst förmlich mit
+            Möglichkeitsenergie fluten. Es ist eine Energie, die aus Geschichten
+            der Hoffnung und des erfolgreichen Widerstands entspringt.</p><p>Es
+            ist die gleiche Energie, die diese Stelen langsam in sich aufsaugen
+            und nach … anderswo schicken. Ihr konzentriert euch und spürt, dass
+            die Stele mit einem ganzen Netzwerk verbunden ist, das sich in alle
+            Richtungen erstreckt wie ein Spinnennetz. Im Zentrum des Netzes
+            befindet sich eine Präsenz der absoluten Finsternis. Ihr hört den
+            Namen Rec Pakken und ein eiskalter Schauer läuft euch über den
+            Rücken, denn die Finsternis starrt euch nun direkt an!</p><p>Ihr
+            unterbrecht hastig die Verbindung. Es ist Zeit zu gehen. Die
+            Verstärkungen kommen nun rasch und dabei handelt es sich nicht nur
+            um die Edeinos, die in der Gegend ihre Lager aufgeschlagen haben.
+            Ihr rast förmlich zurück zum Boot, wobei euch die Kundschafter der
+            Edeinos dicht auf den Fersen sind. Doch ihr schafft es alle
+            rechtzeitig an Bord und flieht flussabwärts, bevor die Dunkelheit
+            zuschlagen kann. Ihr habt heute viele wichtige Informationen über
+            die Invasoren erlangt und den genauen Standort der Reserve-Stele auf
+            der Karte markiert. Mit diesen Informationen könnt ihr und der
+            Delphi-Rat mit dem langen Kampf beginnen, um die Erde
+            zurückzuerobern!</p>
+          failure: >-
+            <p>Mehr und mehr der schuppigen Echsenmenschen tauchen praktisch in
+            jeder Sekunde zwischen den Bäumen auf. Eure einzige Überlebenschance
+            besteht darin, einen Sprint zum Boot hinzulegen und so rasch wie
+            möglich aus der Gegend zu fliehen. Während das Boot flussabwärts
+            rast, hört ihr die wilden Kriegsschreie der Edeinos und Speere
+            prallen von den Seiten ab. Doch ihr schafft es, alle wohlbehalten
+            zum Flugzeugträger zurückzukehren. Ihr seid enttäuscht darüber, dass
+            ihr nicht mehr über die Stele herausfinden konntet, doch es wird
+            andere Tage und andere Einsätze geben, und ihr werdet den Invasoren
+            schon noch zeigen, dass sie nicht unbesiegbar sind.</p>
+        title:
+          show: true
+          level: 1
+        image: {}
+        text:
+          format: 1
+        video:
+          controls: true
+          volume: 0.5
+        src: null
+        category: null
+        ownership:
+          default: -1
+        flags: {}
+        _stats:
+          coreVersion: '14.371'
+          systemId: torgeternity
+          systemVersion: 14.8.0
+          createdTime: null
+          modifiedTime: null
+          lastModifiedBy: null
+          compendiumSource: null
+          duplicateSource: null
+          exportSource: null
+    categories: []
+    sort: 0
+    ownership:
+      default: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.371'
+      systemId: torgeternity
+      systemVersion: 14.8.0
+      createdTime: null
+      modifiedTime: null
+      lastModifiedBy: null
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
 scenes:
   - name: Boot
     navigation: true
@@ -3207,9 +3393,9 @@ scenes:
         otherName2: ''
     regions: []
     _stats:
-      coreVersion: '14.370'
+      coreVersion: '14.371'
       systemId: torgeternity
-      systemVersion: 14.7.8
+      systemVersion: 14.8.0
       createdTime: null
       modifiedTime: null
       lastModifiedBy: null
@@ -3285,9 +3471,9 @@ scenes:
         sort: 0
         flags: {}
         _stats:
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -8746,9 +8932,9 @@ scenes:
       core: {}
     regions: []
     _stats:
-      coreVersion: '14.370'
+      coreVersion: '14.371'
       systemId: torgeternity
-      systemVersion: 14.7.8
+      systemVersion: 14.8.0
       createdTime: null
       modifiedTime: null
       lastModifiedBy: null
@@ -8824,9 +9010,9 @@ scenes:
         sort: 0
         flags: {}
         _stats:
-          coreVersion: '14.370'
+          coreVersion: '14.371'
           systemId: torgeternity
-          systemVersion: 14.7.8
+          systemVersion: 14.8.0
           createdTime: null
           modifiedTime: null
           lastModifiedBy: null
@@ -8859,9 +9045,9 @@ folders:
     sort: 0
     flags: {}
     _stats:
-      coreVersion: '14.370'
+      coreVersion: '14.371'
       systemId: torgeternity
-      systemVersion: 14.7.8
+      systemVersion: 14.8.0
       createdTime: null
       modifiedTime: null
       lastModifiedBy: null
@@ -8878,9 +9064,9 @@ folders:
     sort: 0
     flags: {}
     _stats:
-      coreVersion: '14.370'
+      coreVersion: '14.371'
       systemId: torgeternity
-      systemVersion: 14.7.8
+      systemVersion: 14.8.0
       createdTime: null
       modifiedTime: null
       lastModifiedBy: null
@@ -8897,9 +9083,9 @@ folders:
     sort: 0
     flags: {}
     _stats:
-      coreVersion: '14.370'
+      coreVersion: '14.371'
       systemId: torgeternity
-      systemVersion: 14.7.8
+      systemVersion: 14.8.0
       createdTime: null
       modifiedTime: null
       lastModifiedBy: null
@@ -8910,11 +9096,11 @@ _id: kVuhgQYi6ASP6XPH
 folder: null
 flags: {}
 _stats:
-  coreVersion: '14.370'
+  coreVersion: '14.371'
   systemId: torgeternity
   systemVersion: 14.7.4
   createdTime: 1793284514709
-  modifiedTime: 1795687609251
+  modifiedTime: 1797161438724
   lastModifiedBy: VLUYtUykEuky2tVx
   compendiumSource: null
   duplicateSource: null

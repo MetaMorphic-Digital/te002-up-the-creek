@@ -3079,6 +3079,7 @@ journal:
             test1dn: 10
             test2dn: null
             test1skill: tracking
+            test2skill: zero
           stepB:
             description: >-
               <p>This is a DN 10 find test.</p><p>Once one character finds a
