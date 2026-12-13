@@ -2289,7 +2289,7 @@ journal:
         type: image
         _id: 7Qhn3uaX0S5UymrN
         title:
-          show: false
+          show: true
           level: 1
         image:
           caption: ''
@@ -2317,7 +2317,7 @@ journal:
       - name: About this Adventure
         type: text
         title:
-          show: false
+          show: true
           level: 1
         text:
           format: 1
@@ -2350,7 +2350,7 @@ journal:
       - name: Introduction
         type: text
         title:
-          show: false
+          show: true
           level: 1
         text:
           format: 1
@@ -2476,7 +2476,7 @@ journal:
       - name: 'Scene One: The Journey Begins'
         type: text
         title:
-          show: false
+          show: true
           level: 1
         text:
           format: 1
@@ -2509,7 +2509,7 @@ journal:
       - name: 'Scene Two:  Land Ho!'
         type: text
         title:
-          show: false
+          show: true
           level: 1
         text:
           format: 1
@@ -2542,7 +2542,7 @@ journal:
       - name: Cosm Cards
         type: text
         title:
-          show: false
+          show: true
           level: 1
         text:
           format: 1
@@ -2613,39 +2613,26 @@ journal:
       - name: Credits/Legal
         type: text
         title:
-          show: false
+          show: true
           level: 1
         text:
           format: 1
           content: >-
-            <h2>Original Up the Creek Design Team</h2>
-
-            <p><strong>Writing</strong>: Darrell Hayhurst</p>
-
-            <p><strong>Editing</strong>: Ron Blessing</p>
-
-            <p><strong>Art Direction</strong>: Aaron Acevedo</p>
-
-            <p><strong>Layout</strong>: Aaron Acevedo, Darrell Hayhurst</p>
-
-            <p><strong>Graphic Design</strong>: Aaron Acevedo, Jason Engle, Maik
-            Schmidt</p>
-
-            <p><strong>Cover</strong>: Gunship Revolution</p>
-
-            <p><strong>Interior Illustrations</strong>: Chris Bivins, Talon
-            Dunning, Bien Flores, Gunship Revolution, Alida Saxon, Unique
-            Soparie</p>
-
-            <h2>Up the Creek Foundry Module</h2>
-
-            <p>Adapted for the Torg Eternity Foundry system by Matt Ritchie.</p>
-
-            <hr>
-
-            <p><strong>Torg, The Possibility Wars, and all unique characters,
-            concepts, locations, and creatures are trademarks and / or
-            copyrights of Ulisses Spiele. All rights reserved.</strong></p>
+            <h2>Original Up the Creek Design
+            Team</h2><p><strong>Writing</strong>: Darrell
+            Hayhurst</p><p><strong>Editing</strong>: Ron
+            Blessing</p><p><strong>Art Direction</strong>: Aaron
+            Acevedo</p><p><strong>Layout</strong>: Aaron Acevedo, Darrell
+            Hayhurst</p><p><strong>Graphic Design</strong>: Aaron Acevedo, Jason
+            Engle, Maik Schmidt</p><p><strong>Cover</strong>: Gunship
+            Revolution</p><p><strong>Interior Illustrations</strong>: Chris
+            Bivins, Talon Dunning, Bien Flores, Gunship Revolution, Alida Saxon,
+            Unique Soparie</p><h2>Up the Creek Foundry Module</h2><p>Adapted for
+            the Torg Eternity Foundry system by Matt
+            Ritchie.</p><hr><p><strong>Torg, The Possibility Wars, and all
+            unique characters, concepts, locations, and creatures are trademarks
+            and / or copyrights of Ulisses Spiele. All rights
+            reserved.</strong></p>
         _id: TSs4KVtlu49LCPVB
         image: {}
         video:
@@ -2673,42 +2660,43 @@ journal:
       - name: Drama Cards
         type: text
         title:
-          show: false
+          show: true
           level: 1
         text:
           format: 1
           content: >-
             <p>The conflict line on a Drama Card may contain a special condition
             that applies to one of the sides in the conflict. Here’s what each
-            condition means:</p><ul><li><strong>Setback</strong>: If the heroes
-            suffer a Setback vines (or Gospog) get caught in the propeller and
-            the boat slows down…allowing another 2 Gospog to clamber aboard each
-            Villain turn until the jam is cleared. To clear it a character must
-            move to the back of the boat and make a DN 10 Strength test. If the
-            villains suffer a Setback remove one Gospog as the vines growing on
-            it get caught in the propeller and it is pulled in and ground into
-            small chunks!</li><li><strong>Confused</strong>: The Heroes may not
+            condition means:</p><ul><li><p><strong>Setback</strong>: If the
+            heroes suffer a Setback vines (or Gospog) get caught in the
+            propeller and the boat slows down…allowing another 2 Gospog to
+            clamber aboard each Villain turn until the jam is cleared. To clear
+            it a character must move to the back of the boat and make a DN 10
+            Strength test. If the villains suffer a Setback remove one Gospog as
+            the vines growing on it get caught in the propeller and it is pulled
+            in and ground into small
+            chunks!</p></li><li><p><strong>Confused</strong>: The Heroes may not
             activate Destiny Cards. They may still earn them and play them into
             their Action Pools (see @UUID[.OYKVBxkiym3OKYBn]{Scene One: The
-            Journey Begins}).</li><li><strong>Up</strong>: The side with an Up
-            rolls a die for tests, and then immediately adds another die
-            regardless of the result!</li><li><strong>Fatigue</strong>: Each
-            hero immediately suffers 2 Shock (see Shock below). If the hero is
-            wearing Armor with the Fatigues property she suffers 3 Shock
+            Journey Begins}).</p></li><li><p><strong>Up</strong>: The side with
+            an Up rolls a die for tests, and then immediately adds another die
+            regardless of the result!</p></li><li><p><strong>Fatigue</strong>:
+            Each hero immediately suffers 2 Shock (see Shock below). If the hero
+            is wearing Armor with the Fatigues property she suffers 3 Shock
             instead, or more if the Armor lists a larger number! Gospog are
             immune to Shock, so a Fatigued result doesn’t hamper them at
-            all!</li><li><strong>Inspiration</strong>: Each character on the
-            affected side recovers 2 Shock. See
-            @UUID[Compendium.torgeternity.basic-rules.JournalEntry.EDI95jBrQruLzDXr.JournalEntryPage.Xp1tet83kHrezpIU#damage]{Damage}.</li><li><strong>Surge</strong>:
+            all!</p></li><li><p><strong>Inspiration</strong>: Each character on
+            the affected side recovers 2 Shock. See
+            @UUID[Compendium.torgeternity.basic-rules.JournalEntry.EDI95jBrQruLzDXr.JournalEntryPage.Xp1tet83kHrezpIU#damage]{Damage}.</p></li><li><p><strong>Surge</strong>:
             The reality of the Living Land pushes against Storm Knights who have
             contradictory items. Each player rolls a d20. On a 1, a character
             with a contradiction Disconnects (see below). The Realm Runner is
             carrying items that don’t just exceed the Living Land’s axioms, they
             exceed his own! He Disconnects on a roll of 1-4 so long as he’s
-            carrying them.</li><li><strong>Flurry</strong>: Resolve all actions
-            for that side normally. Then every character on that side acts
-            again!</li></ul><h3>Approved Actions</h3><p>At the bottom of the
-            card one or two of the following are listed: Attack, Defend,
+            carrying them.</p></li><li><p><strong>Flurry</strong>: Resolve all
+            actions for that side normally. Then every character on that side
+            acts again!</p></li></ul><h3>Approved Actions</h3><p>At the bottom
+            of the card one or two of the following are listed: Attack, Defend,
             Intimidate, Maneuver, Taunt, and Trick, plus “Any” and “Any
             Multi-Action”. If a character attempts the listed action and
             succeeds the player draws a new Destiny Card. Introduce the basics
@@ -2779,7 +2767,7 @@ journal:
         type: image
         src: modules/te002-up-the-creek/images/edeinos-warrior-threat-card.webp
         title:
-          show: false
+          show: true
           level: 1
         _id: m0LJhgvBcHdkCyGb
         image:
@@ -2811,7 +2799,7 @@ journal:
         type: image
         src: modules/te002-up-the-creek/images/gospog-threat-card.webp
         title:
-          show: false
+          show: true
           level: 1
         _id: PxNhvZ0ZocIROSfP
         image:
@@ -2843,7 +2831,7 @@ journal:
         type: image
         src: modules/te002-up-the-creek/images/tyrannosaurus-threat-card.webp
         title:
-          show: false
+          show: true
           level: 1
         _id: D4VgbEDapmnCRGa5
         image:
@@ -2876,7 +2864,7 @@ journal:
         type: image
         _id: GtRBdQehpRXiFM1B
         title:
-          show: false
+          show: true
           level: 1
         image:
           caption: ''
@@ -2905,7 +2893,7 @@ journal:
         name: Gospog Fight
         type: image
         title:
-          show: false
+          show: true
           level: 1
         image:
           caption: ''
@@ -2937,7 +2925,7 @@ journal:
         name: Edeinos Warrior
         type: image
         title:
-          show: false
+          show: true
           level: 1
         image:
           caption: ''
@@ -2969,7 +2957,7 @@ journal:
         name: Gospog
         type: image
         title:
-          show: false
+          show: true
           level: 1
         image:
           caption: ''
@@ -3002,7 +2990,7 @@ journal:
         name: Tyrannosaurus
         type: image
         title:
-          show: false
+          show: true
           level: 1
         image:
           caption: ''
@@ -8959,7 +8947,7 @@ _stats:
   systemId: torgeternity
   systemVersion: 14.7.4
   createdTime: 1793283533619
-  modifiedTime: 1797163491411
+  modifiedTime: 1797200796039
   lastModifiedBy: VLUYtUykEuky2tVx
   compendiumSource: null
   duplicateSource: null
